@@ -1,0 +1,38 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use App\Models\Company;
+
+class CompanySeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        Company::create([
+            'name_company' => 'Empresa 1',
+        ]);
+        Company::create([
+            'name_company' => 'Empresa 2',
+        ]);
+        Company::create([
+            'name_company' => 'Empresa 3',
+        ]);
+        Company::create([
+            'name_company' => 'Empresa 4',
+        ]);
+        Company::create([
+            'name_company' => 'Empresa 5',
+        ]);
+            Company::create([
+                'name_company' => 'Empresa 6',
+            ]);
+            Company::create([
+                'name_company' => 'Empresa 7',
+            ]);
+    }
+}
